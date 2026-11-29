@@ -1373,7 +1373,7 @@
             "open_issues": 113,
             "owner": "lllyasviel",
             "repo": "IC-Light",
-            "stars": 8590,
+            "stars": 8591,
             "topics": []
           },
           "first_seen": "2026-10-10T23:34:24.323Z"
@@ -1431,7 +1431,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:41:31.020Z",
+    "last_updated": "2026-11-29T01:16:32.347Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome papers on Intrinsic Decomposition & Inverse Rendering",
